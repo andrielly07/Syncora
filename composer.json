@@ -2,6 +2,7 @@
     "name": "davil/syncora",
     "require": {
         "smalot/pdfparser": "^2.12",
-        "vlucas/phpdotenv": "^5.8"
+        "vlucas/phpdotenv": "^5.8",
+        "ext-pdo_mysql": "*"
     }
 }
