@@ -1,7 +1,7 @@
 <?php
 header('Content-Type: application/json; charset=utf-8');
 session_start();
-require_once '../config/conection.php';
+require_once dirname(__DIR__, 2) . '/conection.php';
 
 function responderExclusaoHistorico(int $status, array $dados): void
 {

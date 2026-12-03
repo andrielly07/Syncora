@@ -9,7 +9,7 @@ if (!$usuarioId || !$historicoId) {
     exit('Faça login para baixar este arquivo.');
 }
 
-require_once '../config/conection.php';
+require_once dirname(__DIR__, 2) . '/conection.php';
 
 try {
     $pdo = conect();

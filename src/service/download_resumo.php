@@ -17,7 +17,7 @@ if (!$usuarioId || !$historicoId) {
     erroDownloadResumo(401, 'Faça login para baixar este resumo.');
 }
 
-require_once '../config/conection.php';
+require_once dirname(__DIR__, 2) . '/conection.php';
 try {
     $pdo = conect();
     if (!$pdo instanceof PDO) {

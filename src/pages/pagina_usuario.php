@@ -1,5 +1,5 @@
 <?php
-require_once '../config/conection.php';
+require_once dirname(__DIR__, 2) . '/conection.php';
 session_start();
 
 $sessao = $_SESSION['user'] ?? null;
