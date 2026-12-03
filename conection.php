@@ -24,7 +24,7 @@ function conect()
     $password = envValue('DB_PASSWORD');
 
     try {
-        $dsn = "mysql:host=$servename;dbname=$dbname;charset=utf8mb4";
+        $dsn = "mysql:host=$servename;port=3306;dbname=$dbname;charset=utf8mb4";
         $conn = new PDO($dsn, $username, $password);
         $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
